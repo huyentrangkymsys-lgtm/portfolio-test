@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGUYEN THI HUYEN TRANG - Full-stack Web Engineer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/000000/code.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#home" class="nav-brand">
+                <i class="fas fa-code"></i> NTHT Portfolio
+            </a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="#skills"><i class="fas fa-tools"></i> Skills</a></li>
+                <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">自律学習能力</span>と<br>
+                    確実な実行力を備えた<br>
+                    <span class="highlight">Webエンジニア</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Full-stack Developer | Java Spring Boot | JavaScript | C# | 業務効率化
+                </p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fab fa-java"></i> Java/Spring Boot</span>
+                    <span class="badge"><i class="fab fa-js"></i> JavaScript</span>
+                    <span class="badge"><i class="fas fa-code"></i> C#/.NET</span>
+                    <span class="badge"><i class="fab fa-aws"></i> AWS</span>
+                    <span class="badge"><i class="fas fa-database"></i> PostgreSQL</span>
+                </div>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">
+                        <i class="fas fa-eye"></i> プロジェクトを見る
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i class="fas fa-paper-plane"></i> お問い合わせ
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Nguyen Thi Huyen Trang</h3>
+                    <p class="title">Web Engineer / Sub-leader</p>
+                    <div class="quick-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 大阪府東大阪市</p>
+                        <p><i class="fas fa-language"></i> 日本語N2 | TOEIC 790</p>
+                        <p><i class="fas fa-graduation-cap"></i> ハノイ貿易大学 卒業</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-user-circle"></i> About Me</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    経済学部出身ながら、業務上の課題を解決するために必要な技術をその都度<strong>独学で習得し実践</strong>してきました。
+                    日産ではVBAによる業務自動化、コヤマ・システムではC#による開発、現在はJava/JavaScriptによるWeb開発と、
+                    環境が変わるごとに新たな技術を吸収し、短期間で戦力として貢献してきました。
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>自律学習能力</h3>
+                        <p>VBA、C#、Java/JavaScriptを独学で習得。AI実装検定A級、Java Gold SE 11を取得。</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>リーダーシップ</h3>
+                        <p>入社1年目よりサブリーダーとしてチームをサポート。約7名規模のプロジェクトを進行。</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>業務効率化</h3>
+                        <p>VBAツールで関連業務の工数を約50%削減。効率化思考でプロジェクトに貢献。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-briefcase"></i> 職務経歴</h2>
+            <div class="timeline">
+                <!-- Current Job -->
+                <div class="timeline-item">
+                    <div class="timeline-date">2023年9月〜現在</div>
+                    <div class="timeline-content">
+                        <h3>ウイルテック株式会社 <span class="job-title">Webエンジニア / サブリーダー</span></h3>
+                        <p class="company-desc"><i class="fas fa-building"></i> 外国人向け就職支援サービス事業、Webシステム開発・運用</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> 外国人求職者向け応募サイト、企業向け管理画面の設計・開発・保守</li>
+                            <li><i class="fas fa-check-circle"></i> Java (Spring Boot) API開発、JavaScriptフロントエンド開発</li>
+                            <li><i class="fas fa-check-circle"></i> 既存システムのUI/UX改善と完全なレスポンシブ対応化</li>
+                            <li><i class="fas fa-check-circle"></i> 入社1年目でサブリーダー役を任され、チームをサポート</li>
+                            <li><i class="fas fa-check-circle"></i> PostgreSQLを用いたDB設計・実装、AWS(EC2, S3, RDS)での運用</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>Spring Boot</span>
+                            <span>JavaScript</span>
+                            <span>PostgreSQL</span>
+                            <span>AWS</span>
+                            <span>GitLab</span>
+                            <span>Jira</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Previous Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">2019年8月〜2023年8月</div>
+                    <div class="timeline-content">
+                        <h3>コヤマ・システム株式会社 <span class="job-title">ソフトウェアエンジニア</span></h3>
+                        <p class="company-desc"><i class="fas fa-building"></i> 検査装置の制御ソフトウェア開発・テスト</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> 製造業向け検査装置のカスタム制御ソフトウェア開発</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>独学でC#を習得</strong>し、画像処理ロジック等、全体の約40%の実装を担当</li>
+                            <li><i class="fas fa-check-circle"></i> 社内唯一の外国人エンジニアとして自律的に業務を遂行</li>
+                            <li><i class="fas fa-check-circle"></i> 顧客との要件ヒアリング、仕様書作成・管理、テスト対応</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>C#</span>
+                            <span>.NET</span>
+                            <span>HTML/CSS</span>
+                            <span>ソフトウェアテスト</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Previous Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">2016年10月〜2019年7月</div>
+                    <div class="timeline-content">
+                        <h3>日産テクノベトナム株式会社 <span class="job-title">総務 (VBA開発担当)</span></h3>
+                        <p class="company-desc"><i class="fas fa-building"></i> 自動車部品の設計・開発支援（総務部門所属）</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> 総務・人事部門の事務作業効率化のためのVBAツール開発</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>独学でVBAを習得</strong>し、数千ファイルの定型的なExcel/Word処理を自動化</li>
+                            <li><i class="fas fa-check-circle"></i> 開発したツールで関連業務の工数を<strong>約50%削減</strong>することに成功</li>
+                            <li><i class="fas fa-check-circle"></i> 日越間の社内コミュニケーションサポート（日本語スピーチコンテスト司会等）</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>VBA</span>
+                            <span>Excel</span>
+                            <span>Word</span>
+                            <span>業務効率化</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-tools"></i> 技術スキル</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> プログラミング言語</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Java (Spring Boot)</span>
+                            <span class="skill-level">実務2年</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript (ES6+)</span>
+                            <span class="skill-level">実務2年</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>C# (.NET)</span>
+                            <span class="skill-level">実務2年</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>SQL (PostgreSQL)</span>
+                            <span class="skill-level">実務2年</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>VBA</span>
+                            <span class="skill-level">実務3年</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Frameworks -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> ツール・フレームワーク</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fas fa-leaf"></i> Spring Framework</span>
+                        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git (GitLab)</span>
+                        <span class="skill-tag"><i class="fab fa-jira"></i> Jira</span>
+                        <span class="skill-tag"><i class="fab fa-aws"></i> AWS (EC2, S3, RDS)</span>
+                        <span class="skill-tag"><i class="fas fa-database"></i> PostgreSQL</span>
+                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5/CSS3</span>
+                        <span class="skill-tag"><i class="fab fa-linux"></i> Linux</span>
+                        <span class="skill-tag"><i class="fab fa-windows"></i> Windows</span>
+                    </div>
+                </div>
+                
+                <!-- Soft Skills & Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-users"></i> ソフトスキル・言語</h3>
+                    <div class="soft-skills">
+                        <div class="soft-skill-item">
+                            <span>自律学習能力</span>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <span>リーダーシップ</span>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <span>問題解決力</span>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <span>日本語 (N2)</span>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="soft-skill-item">
+                            <span>英語 (TOEIC 790)</span>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-project-diagram"></i> 主なプロジェクト</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-globe"></i> 外国人向け人材紹介プラットフォーム</h3>
+                        <span class="project-date">2023-現在</span>
+                    </div>
+                    <p class="project-desc">応募サイト、企業管理画面、社内業務システムのフルスタック開発</p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> マーケティングチームの業務効率大幅改善</li>
+                        <li><i class="fas fa-check"></i> UI/UX改善と完全レスポンシブ対応</li>
+                        <li><i class="fas fa-check"></i> 4ヶ月で新システム開発・導入</li>
+                        <li><i class="fas fa-check"></i> サブリーダーとして開発進行をけん引</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Spring Boot</span>
+                        <span>JavaScript</span>
+                        <span>PostgreSQL</span>
+                        <span>AWS</span>
+                        <span>GitLab</span>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-industry"></i> 検査装置制御ソフトウェア</h3>
+                        <span class="project-date">2019-2023</span>
+                    </div>
+                    <p class="project-desc">製造業向けカスタム制御ソフトウェア開発</p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> 画像処理ロジックの実装（全体の約40%）</li>
+                        <li><i class="fas fa-check"></i> 実機を用いた詳細テストと不具合対応</li>
+                        <li><i class="fas fa-check"></i> 顧客との要件ヒアリング・仕様書作成</li>
+                        <li><i class="fas fa-check"></i> 取扱説明書、ネットワーク構成図作成</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>C#</span>
+                        <span>.NET</span>
+                        <span>HTML/CSS</span>
+                        <span>ソフトウェアテスト</span>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-tachometer-alt"></i> 業務効率化VBAツール</h3>
+                        <span class="project-date">2016-2019</span>
+                    </div>
+                    <p class="project-desc">総務・人事部門の定型的なExcel/Word処理自動化</p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> 数千ファイルの自動処理を実現</li>
+                        <li><i class="fas fa-check"></i> 関連業務の工数約50%削減</li>
+                        <li><i class="fas fa-check"></i> 部門全体への導入とユーザーサポート</li>
+                        <li><i class="fas fa-check"></i> 自律学習力の原点となる経験</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>VBA</span>
+                        <span>Excel</span>
+                        <span>Word</span>
+                        <span>業務自動化</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-certificate"></i> 資格・認定</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI 実装検定 A級</h3>
+                    <p class="cert-date">2025年7月 取得</p>
+                    <p>AI・機械学習プロジェクトの実装基礎力を証明</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Javaプログラマ Gold SE 11</h3>
+                    <p class="cert-date">2025年1月 取得</p>
+                    <p>Java技術基盤を体系的に習得</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h3>基本情報技術者</h3>
+                    <p class="cert-date">2023年7月 取得</p>
+                    <p>ITエンジニアとしての基礎知識を公式に認定</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>日本語能力試験 N2</h3>
+                    <p class="cert-date">2016年12月 取得</p>
+                    <p>ビジネス上の技術議論・ドキュメント作成に支障のない日本語力</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>TOEIC 790点</h3>
+                    <p class="cert-date">2017年4月 取得</p>
+                    <p>国際的な技術文書やコミュニケーションに対応可能な英語力</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-envelope"></i> Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>huyentrang.kymsys@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>070-8536-8416</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>大阪府東大阪市喜里川町12－20</p>
+                            <p>最寄り駅: 枚岡駅 (10分)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-file-alt"></i>
+                        <div>
+                            <h3>Resume</h3>
+                            <p>職務経歴書・履歴書 (日本語) を提供可能</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-links">
+                    <a href="https://github.com/huyentrangkymsys-lgtm" class="social-link" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="mailto:huyentrang.kymsys@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i> Emailを送る
+                    </a>
+                    <a href="#home" class="social-link">
+                        <i class="fas fa-download"></i> PDF Portfolio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>NTHT Portfolio</span>
+                </div>
+                <p class="footer-text">
+                    「任せて安心」と言われる、自律的な学習力と実行力を活かし、御社のプロジェクトに貢献します。
+                </p>
+                <div class="footer-copyright">
+                    <p>&copy; <span id="current-year">2025</span> Nguyen Thi Huyen Trang. All rights reserved.</p>
+                    <p>This portfolio is hosted on GitHub Pages.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
