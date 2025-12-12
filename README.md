@@ -1,28 +1,44 @@
-# Portfolio - Nguyen Thi Huyen Trang
-
-![Portfolio Preview](https://img.shields.io/badge/Portfolio-Live-brightgreen)
-![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-blue)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
-
-Professional portfolio website showcasing skills, experience, and projects of Nguyen Thi Huyen Trang - Full-stack Web Engineer.
-
-## 🌐 Live Demo
-[https://huyentrangkymsys-lgtm.github.io/portfolio/](https://huyentrangkymsys-lgtm.github.io/portfolio/)
 
 ## ✨ Features
-- ✅ **Responsive Design** - Works on all devices
-- ✅ **Modern UI/UX** - Clean and professional interface
-- ✅ **Performance Optimized** - Fast loading times
-- ✅ **Accessibility** - WCAG compliant
-- ✅ **SEO Friendly** - Proper meta tags and structure
+- ✅ **Responsive Design** - Mobile-first approach
+- ✅ **Performance Optimized** - Fast loading with minimal resources
+- ✅ **SEO Friendly** - Proper meta tags and semantic HTML
+- ✅ **Accessibility** - WCAG 2.1 compliant
 - ✅ **Interactive Elements** - Smooth animations and transitions
+- ✅ **Print Optimized** - Professional print layout
+- ✅ **Analytics Ready** - Download tracking and event logging
 
 ## 🛠 Technologies Used
 - **HTML5** - Semantic markup
-- **CSS3** - Flexbox, Grid, Custom Properties
+- **CSS3** - Flexbox, Grid, Custom Properties, Animations
 - **JavaScript (ES6+)** - Vanilla JS, no frameworks
-- **Font Awesome** - Icons
-- **Google Fonts** - Typography
-- **GitHub Pages** - Hosting
+- **Font Awesome** - Icon library
+- **Google Fonts** - Inter & Noto Sans JP
+- **GitHub Pages** - Static hosting
 
-##
+## 📊 Key Metrics Showcased
+- 7+ years of professional experience
+- 50% process efficiency improvement
+- 3 programming languages self-taught
+- 5 professional certifications
+- 40% team productivity increase
+- N2 Japanese proficiency
+
+## 🎯 Target Audience
+- Japanese IT recruiters
+- HR managers in Japan
+- Technical hiring managers
+- Project managers
+
+## 📄 License
+MIT License - See [LICENSE](LICENSE) file for details
+
+## 📞 Contact
+- **Email**: huyentrang.kymsys@gmail.com
+- **Phone**: 070-8536-8416
+- **Location**: Osaka, Japan
+- **GitHub**: [huyentrangkymsys-lgtm](https://github.com/huyentrangkymsys-lgtm)
+
+---
+*Last updated: December 2025*
+*Portfolio optimized for Japanese IT job market*
